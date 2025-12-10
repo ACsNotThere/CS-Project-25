@@ -1,2 +1,2 @@
 # CS-Club-Projects
-Projects for CS Club I made
+All my projects for my high school's Computer Science Club!
