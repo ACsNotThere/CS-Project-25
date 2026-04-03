@@ -1,2 +1,3 @@
 # CS-Club-Projects
-My project for my high school's Computer Science Club (2024-2025)!
+
+This repository is an archive for my first Java project in my high school's Computer Science Club.
